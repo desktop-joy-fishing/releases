@@ -23,8 +23,8 @@
 
 ## 후원 안내
 냥붕터와 광장/친구 방은 무료로 운영합니다.
-추후 GitHub Sponsors 활성화 후 상단 `Sponsor` 버튼과 이 영역에 후원 링크가 열립니다.
-<!-- 후원 등록 완료 후 아래 주석을 해제하고 실제 주소를 넣으세요.
-- [GitHub Sponsors로 응원하기](https://github.com/sponsors/YOUR_ID)
-- [Buy Me a Coffee](https://buymeacoffee.com/YOUR_ID)
+서버비와 캐릭터 업데이트를 응원하고 싶다면 아래 링크를 이용해 주세요.
+- [GitHub Sponsors로 응원하기](https://github.com/sponsors/JungMK0720)
+<!-- 추후 한국 비개발자용 크티(ctee.kr) 페이지 추가 시 아래 주석을 해제하세요.
+- [국내 카드/간편결제로 응원하기 (크티)](https://ctee.kr/place/YOUR_ID)
 -->

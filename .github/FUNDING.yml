@@ -1,8 +1,4 @@
-# GitHub Sponsors / 후원 버튼 설정 템플릿 (공개 다운로드 저장소용)
-# GitHub Sponsors 등록 승인 후 아래 해당 줄의 '#'을 지우고 실제 아이디를 입력해 푸시하면
-# 저장소 상단과 릴리스 페이지에 "Sponsor" 버튼이 자동으로 표시됩니다.
-
-# github: [JungMK0720]
-# buy_me_a_coffee: your-handle
-# ko_fi: your-handle
-# custom: ["https://example.com/support"]
+# GitHub Sponsors 활성화 완료 (https://github.com/sponsors/JungMK0720)
+github: [JungMK0720]
+# 추후 한국 비개발자용 크티(ctee.kr) 페이지 추가 시 아래 주석을 해제하세요.
+# custom: ["https://ctee.kr/place/your-handle"]
